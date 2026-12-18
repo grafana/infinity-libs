@@ -191,6 +191,15 @@ func TestEvaluateInFrame(t *testing.T) {
 	}
 }
 
+func TestEvaluateInFrameWithEmptyInList(t *testing.T) {
+	input := data.NewFrame("test", data.NewField("sample", nil, []*float64{utils.P(float64(1)), utils.P(float64(2))}))
+	var err error
+	require.NotPanics(t, func() {
+		_, err = framesql.EvaluateInFrame(`sum(sample) in ()`, input)
+	})
+	require.Error(t, err)
+}
+
 func toFP(v float64) *float64 {
 	return &v
 }
