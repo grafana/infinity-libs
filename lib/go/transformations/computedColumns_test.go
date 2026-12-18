@@ -37,6 +37,19 @@ func TestGetFrameWithComputedColumns(t *testing.T) {
 	}
 }
 
+func TestGetFrameWithComputedColumnsWithEmptyInList(t *testing.T) {
+	input := data.NewFrame("sample", data.NewField("group", nil, []string{"A", "B"}))
+	columns := []transformations.ComputedColumn{{Selector: "group in ()", Text: "matched"}}
+	var got *data.Frame
+	var err error
+	require.NotPanics(t, func() {
+		got, err = transformations.GetFrameWithComputedColumns(input, columns)
+	})
+	require.NoError(t, err)
+	output := data.NewFrame("sample", data.NewField("group", nil, []string{"A", "B"}), data.NewField("matched", nil, []*string{nil, nil}))
+	assert.Equal(t, output, got)
+}
+
 func toFP(v float64) *float64 {
 	return &v
 }
