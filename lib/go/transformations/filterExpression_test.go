@@ -205,6 +205,20 @@ func TestApplyFilter(t *testing.T) {
 	}
 }
 
+func TestApplyFilterWithEmptyInList(t *testing.T) {
+	frame := data.NewFrame("hello", data.NewField("group", nil, []string{"A", "B"}))
+	for _, expression := range []string{"group in ()", "!(group in ())", "group == 'A' || group in ()"} {
+		t.Run(expression, func(t *testing.T) {
+			var err error
+			require.NotPanics(t, func() {
+				_, err = transformations.ApplyFilter(frame, expression)
+			})
+			require.Error(t, err)
+			require.ErrorIs(t, err, transformations.ErrEvaluatingFilterExpression)
+		})
+	}
+}
+
 func Test_GetNormalizedValueForExpressionEvaluation(t *testing.T) {
 	tests := []struct {
 		field *data.Field
