@@ -176,14 +176,14 @@ __metadata:
   linkType: hard
 
 "@changesets/write@npm:^1.0.1":
-  version: 1.1.0
-  resolution: "@changesets/write@npm:1.1.0"
+  version: 1.1.1
+  resolution: "@changesets/write@npm:1.1.1"
   dependencies:
     "@changesets/format": "npm:^0.1.3"
     "@changesets/types": "npm:^7.1.0"
     human-id: "npm:^4.2.2"
     yaml: "npm:^2.9.0"
-  checksum: 10c0/319143a049dcaae663b6b148835c187187f36f3e1c7461fd832129fb23ddddeaf6d27bfd6072e922a9b51ca6c34bbb9447a72bdaf463ae18bdc20eea8c48ff31
+  checksum: 10c0/60b9825327574561b156de64def0681348be6d00cf4c58bafd23683bbfef04feab3f44c115013b552312d9fb3677099434705e41a6d74c5b5812175d6d78a549
   languageName: node
   linkType: hard
 
@@ -1145,9 +1145,9 @@ __metadata:
   linkType: hard
 
 "fast-equals@npm:^6.0.0":
-  version: 6.4.3
-  resolution: "fast-equals@npm:6.4.3"
-  checksum: 10c0/31b329895a0f0d5c332680e655e5d11ae8ae85bf219d69a80b69ab4b996313a967f107e49c8779e45b1d8ece897d6755022fd82b77c5c887c4b9566c74d30c97
+  version: 6.4.4
+  resolution: "fast-equals@npm:6.4.4"
+  checksum: 10c0/355c72f9ef23202c076bb2e7174e61862bc8d74aba07501259378e4cc3c9f1a1bd9d02855daf43f325bda82d5d5b09ac438aefc998ad92af94909b566f75ac61
   languageName: node
   linkType: hard
 
@@ -1338,9 +1338,9 @@ __metadata:
   linkType: hard
 
 "tinyexec@npm:^1.3.1":
-  version: 1.5.0
-  resolution: "tinyexec@npm:1.5.0"
-  checksum: 10c0/4a2f81e3928b462c67cab0c79b7140dcdd376d2cd7a1ac3be9af2d51fc26c321fb162851011f51a32e2e2abe27a0b81546dd1e74c195984d33eacb99c360a92c
+  version: 1.5.1
+  resolution: "tinyexec@npm:1.5.1"
+  checksum: 10c0/829036d0a65f886b24566a4b4cffdf0c2338d3728d185393a9e408b737d66f783367c9d6250de9c532516e6c4f2051fc8f0b560e693ce9d7a5cd934fbca1ef89
   languageName: node
   linkType: hard
 
