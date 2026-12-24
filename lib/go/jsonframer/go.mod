@@ -1,6 +1,6 @@
 module github.com/grafana/infinity-libs/lib/go/jsonframer
 
-go 1.27.0
+go 1.27.5
 
 require (
 	github.com/grafana/grafana-plugin-sdk-go v0.299.0
